@@ -1,0 +1,4 @@
+- source: project
+  quarto-pub:
+    - id: aaff55b6-156f-47c1-bf87-ff5b5bf14f23
+      url: https://mikelydeamore.quarto.pub/cwd-2025-demo-blog

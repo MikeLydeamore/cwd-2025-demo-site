@@ -1,0 +1,23 @@
+project:
+  type: website
+
+website:
+  title: "cwd-demo-blog"
+  navbar:
+    right:
+      - about.qmd
+      - icon: github
+        href: https://github.com/
+      - icon: twitter
+        href: https://twitter.com
+      - icon: linkedin
+        href: https://www.linkedin.com/
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+
+
+
